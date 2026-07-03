@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "aeb73b4102b3bb84",
+    "type": "split",
+    "children": [
+      {
+        "id": "43e625a9907ee859",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32a28e606bb3aecc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/01. Styling a Web Page with CSS/03. Colors and Names in CSS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03. Colors and Names in CSS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e63b60c19e75aa1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3a5fbdbd62f4834",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "742bac91d5358a8a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0dbf7edbdd7a1e08",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f6d735f05b8779c8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 208.5
+  },
+  "right": {
+    "id": "85e52d38d124c63c",
+    "type": "split",
+    "children": [
+      {
+        "id": "46eb7d3c2bf2b9b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "586554adb19dfe9b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Programming Foundations with JavaScript, HTML and CSS/Designing a Web Page with HTML and CSS/Building a Webpage with HTML/02. Metadata and Sectioning Elements.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 02. Metadata and Sectioning Elements"
+            }
+          },
+          {
+            "id": "4a83ecf06ba534e3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Programming Foundations with JavaScript, HTML and CSS/Designing a Web Page with HTML and CSS/Building a Webpage with HTML/02. Metadata and Sectioning Elements.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 02. Metadata and Sectioning Elements"
+            }
+          },
+          {
+            "id": "460338a0b5ebb2a8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9cb7d0f02a8b09b2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f75b96fa03e8a0b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Programming Foundations with JavaScript, HTML and CSS/Designing a Web Page with HTML and CSS/Building a Webpage with HTML/02. Metadata and Sectioning Elements.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 02. Metadata and Sectioning Elements"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "742bac91d5358a8a",
+  "lastOpenFiles": [
+    "Programming Foundations with JavaScript, HTML and CSS/01. Algorithms and Programming Concepts",
+    "_MOC - Geral.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/01. Styling a Web Page with CSS/03. Colors and Names in CSS.md",
+    "_recovery-protocol.md",
+    "AGENTS.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/01. Styling a Web Page with CSS/02. CSS Basics.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/01. Styling a Web Page with CSS/01. How CSS Is Used to Design Web Pages.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/06. Lists and Tables.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/01. Styling a Web Page with CSS",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/05. Images and Storage.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/04. Adding Images and Links.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/03. Formatting Text and Nesting Tags.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/02. Metadata and Sectioning Elements.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/01. What Is HTML.md",
+    "_capture-protocol.md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML/00. Using CodePen.md",
+    "_protocolo-de-recuperacao.md",
+    "_protocolo-de-captura.md",
+    "Welcome.md",
+    "_protocolo-de-recuperacao (1).md",
+    "_protocolo-de-captura (1).md",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS/00. Building a Webpage with HTML",
+    "Programming Foundations with JavaScript, HTML and CSS/00. Designing a Web Page with HTML and CSS",
+    "Programming Foundations with JavaScript, HTML and CSS",
+    "Untitled"
+  ]
+}
